@@ -78,7 +78,7 @@ The lab demonstrated a complete Win32 application lifecycle from packaging throu
 
 ## Technical Documentation
 
-[View the full technical documentation (PDF)](https://github.com/guyleonchen/Lab-10-Deploying-a-Win32-Application-Google-Chrome-Using-Microsoft-Intune-/blob/main/Lab10%20Deploying%20a%20Win32%20Application%20(Google%20Chrome)%20Using%20Microsoft%20Intune.pdf)
+[View the full technical documentation (PDF)](https://github.com/guyleonchen/Intune-Win32-Application-Deployment/blob/main/Lab10%20Deploying%20a%20Win32%20Application%20(Google%20Chrome)%20Using%20Microsoft%20Intune.pdf)
 
 ---
 
